@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.1](https://github.com/miradorlabs/plugins/compare/v1.3.0...v1.3.1) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** bump minimatch override from 11.0.4 to 11.0.10 ([#23](https://github.com/miradorlabs/plugins/issues/23)) ([78936fb](https://github.com/miradorlabs/plugins/commit/78936fb37a9217d550461afe20845657ac74f694))
+* **deps:** override vulnerable minimatch 10 with 11.0.4 ([#19](https://github.com/miradorlabs/plugins/issues/19)) ([6925747](https://github.com/miradorlabs/plugins/commit/6925747ae076c94ba7b649d47d8a5a425def8efd))
+* **deps:** patch vulnerable transitive tooling dependencies ([#18](https://github.com/miradorlabs/plugins/issues/18)) ([9a28454](https://github.com/miradorlabs/plugins/commit/9a2845415b4612a207d362d0a99618e3c3bb67f6))
+* **deps:** replace deepmerge with a patched vendored copy ([#21](https://github.com/miradorlabs/plugins/issues/21)) ([4840621](https://github.com/miradorlabs/plugins/commit/48406216dad201cf418589753977dfcfb8b52564))
+* **deps:** update cross-spawn, jest, and glob for alerts [#42](https://github.com/miradorlabs/plugins/issues/42)-[#45](https://github.com/miradorlabs/plugins/issues/45) ([#24](https://github.com/miradorlabs/plugins/issues/24)) ([09dd562](https://github.com/miradorlabs/plugins/commit/09dd562f2731246ff7f726409d20c6291e001f19))
+
 ## [1.3.0](https://github.com/miradorlabs/plugins/compare/v1.2.0...v1.3.0) (2026-06-02)
 
 
